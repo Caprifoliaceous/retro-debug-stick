@@ -1,0 +1,12 @@
+{
+  "name": "DebugStick",
+  "displayName": "DebugStick",
+  "version": "1.0.0",
+  "author": "LiteLoader 1.12.2 port of the Minecraft 1.13+ debug stick",
+  "mcversion": "1.12.2",
+  "revision": "1",
+  "description": "Adds the debug stick from 1.13+ to 1.12.2. Right-click a block to cycle the selected block state property (sneak for previous value), left-click to select the next property (sneak for previous). Needs creative mode and permission level 2. Works in singleplayer; on remote servers use /give @p stick 1 0 {DebugStick:1b} and the mod runs /setblock.",
+  "mixinConfigs": [
+    "mixins.debugstick.json"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "debugstick.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "minVersion": "0.7",
+  "refmap": "mixins.debugstick.refmap.json",
+  "client": [
+    "PlayerControllerMPMixin",
+    "RenderItemMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
