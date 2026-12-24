@@ -1,6 +1,6 @@
-# old-debug-stick
+# retro-debug-stick
 
-This LiteLoader mod transplants the item `debug_stick` from 1.13+ into 1.12.2.
+This LiteLoader mod backports the item `debug_stick` from 1.13+ into 1.12.2.
 
 To get the item, you can simply pick it in the tools inventory or use command `/give @s minecraft:debug_stick`.
 
