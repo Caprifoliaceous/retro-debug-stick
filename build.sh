@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Rebuilds dist/DebugStick-1.0.0.litemod from src/.
+# Rebuilds dist/DebugStick-1.0.1.litemod from src/.
 # Needs: JDK 8, the 1.12.2 notch jar, LiteLoader 1.12.2 jar, MCP stable-39 srgs, LWJGL 2 jar.
 set -euo pipefail
 cd "$(dirname "$0")"
@@ -37,8 +37,9 @@ rm -f build/classes.jar
 rm -rf build/pkg && mkdir -p build/pkg
 cp src/main/resources/litemod.json src/main/resources/mixins.debugstick.json \
    src/main/resources/mixins.debugstick.refmap.json src/main/resources/NOTICE.txt build/pkg/
+cp -r src/main/resources/assets build/pkg/
 (cd build/pkg && "$JDK/jar.exe" xf ../../build/obf.jar && rm -rf META-INF)
 
-rm -f dist/DebugStick-1.0.0.litemod
-"$JDK/jar.exe" cfM dist/DebugStick-1.0.0.litemod -C build/pkg .
-"$JDK/java.exe" -cp "build/tools;build/tools/asm.jar" Verify dist/DebugStick-1.0.0.litemod "$MCJAR" "$LLJAR"
+rm -f dist/DebugStick-1.0.1.litemod
+"$JDK/jar.exe" cfM dist/DebugStick-1.0.1.litemod -C build/pkg .
+"$JDK/java.exe" -cp "build/tools;build/tools/asm.jar" Verify dist/DebugStick-1.0.1.litemod "$MCJAR" "$LLJAR"

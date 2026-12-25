@@ -10,7 +10,6 @@ import net.minecraft.block.state.BlockStateContainer;
 import net.minecraft.block.state.IBlockState;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.entity.EntityPlayerSP;
-import net.minecraft.init.Items;
 import net.minecraft.item.ItemStack;
 import net.minecraft.nbt.NBTTagCompound;
 import net.minecraft.server.MinecraftServer;
@@ -29,20 +28,7 @@ public final class DebugStickHandler
 
 	public static boolean isDebugStick(ItemStack stack)
 	{
-		if (stack.isEmpty())
-		{
-			return false;
-		}
-		if (stack.getItem() == ItemDebugStick.INSTANCE)
-		{
-			return true;
-		}
-		if (stack.getItem() == Items.STICK)
-		{
-			NBTTagCompound tag = stack.getTagCompound();
-			return tag != null && tag.getBoolean("DebugStick");
-		}
-		return false;
+		return !stack.isEmpty() && stack.getItem() == ItemDebugStick.INSTANCE;
 	}
 
 	public static void handleUse(EntityPlayerSP player, ItemStack stack, BlockPos pos)

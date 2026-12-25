@@ -3,4 +3,4 @@ DebugStick (LiteLoader 1.12.2)
 A LiteLoader 1.12.2 port of the debug stick added in Minecraft 1.13
 (net.minecraft.world.item.DebugStickItem). Behaviour, action bar messages
 and the DebugProperty item NBT layout follow Minecraft 1.16.5. The item
-model reuses the vanilla stick model.
+uses the vanilla stick model and texture with an enchantment glint.

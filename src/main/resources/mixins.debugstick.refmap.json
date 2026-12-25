@@ -4,9 +4,6 @@
       "processRightClickBlock": "Lbsa;a(Lbud;Lbsb;Let;Lfa;Lbhe;Lub;)Lud;",
       "clickBlock": "Lbsa;a(Let;Lfa;)Z",
       "onPlayerDamageBlock": "Lbsa;b(Let;Lfa;)Z"
-    },
-    "debugstick/mixin/RenderItemMixin": {
-      "registerItems": "Lbzw;b()V"
     }
   }
 }

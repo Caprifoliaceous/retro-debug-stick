@@ -5,8 +5,7 @@
   "minVersion": "0.7",
   "refmap": "mixins.debugstick.refmap.json",
   "client": [
-    "PlayerControllerMPMixin",
-    "RenderItemMixin"
+    "PlayerControllerMPMixin"
   ],
   "injectors": {
     "defaultRequire": 1
